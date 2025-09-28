@@ -1,0 +1,19 @@
+{
+  "name": "ejercicio-3",
+  "version": "1.0.0",
+  "description": "Realizar una API con ExpressJS que gestione el listado de alumnos de una carrera.\r Guardar el nombre del alumno, la materia y tres notas en una base de datos MySQL.\r Verificar en la API al momento de crear/modificar que no se repitan alumnos con\r el mismo nombre y materia. Para las materias emplear una tabla aparte relacionada\r a la tabla de alumnos.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --env-file=.env --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "mysql2": "^3.15.1"
+  }
+}
