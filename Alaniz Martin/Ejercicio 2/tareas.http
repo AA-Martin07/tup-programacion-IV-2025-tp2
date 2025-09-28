@@ -1,0 +1,34 @@
+@URL = http://localhost:3000
+
+
+GET {{URL}}/tareas
+Content-Type: application/json
+
+###
+GET {{URL}}/tareas?estadoTareas=false
+Content-Type: application/json
+
+###
+GET {{URL}}/tareas/1
+Content-Type: application/json
+
+###
+PUT {{URL}}/tareas/2
+Content-Type: application/json
+
+{
+    "tarea": "parece que no se compra pan",
+    "tarea_completada": "true"
+}
+###
+POST {{URL}}/tareas
+Content-Type: application/json
+
+{
+    "tarea": "Esta es una tarea nueva",
+    "tarea_completada": "false"
+}
+
+###
+DELETE {{URL}}/tareas/5
+Content-Type: application/json
