@@ -1,0 +1,14 @@
+import express from 'express'
+import { conectarDB } from './db.js'
+import rectangulosRouter from './rectangulos.js'
+conectarDB()
+
+const app = express()
+const port = 3000
+
+app.use(express.json())
+app.use("/rectangulos", rectangulosRouter)
+
+app.listen(port, () => {
+  console.log(`La aplicación está funcionando en http://localhost:${port}`)
+})

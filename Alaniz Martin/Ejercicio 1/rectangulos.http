@@ -1,0 +1,30 @@
+@URL = http://localhost:3000
+
+
+GET {{URL}}/rectangulos
+Content-Type: application/json
+
+###
+GET {{URL}}/rectangulos/1
+Content-Type: application/json
+
+###
+PUT {{URL}}/rectangulos/9
+Content-Type: application/json
+
+{
+    "base": 7.2,
+    "altura": 14
+}
+###
+POST {{URL}}/rectangulos
+Content-Type: application/json
+
+{
+    "base": "55.5",
+    "altura": 40
+}
+
+###
+DELETE {{URL}}/rectangulos/1
+Content-Type: application/json
